@@ -1,0 +1,76 @@
+.table-container{
+
+margin-left:280px;
+
+padding:40px;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+th{
+
+background:rgba(255,255,255,.18);
+
+padding:18px;
+
+}
+
+td{
+
+padding:16px;
+
+text-align:center;
+
+}
+
+tr:nth-child(even){
+
+background:rgba(255,255,255,.05);
+
+}
+
+.delete-btn{
+
+padding:10px 20px;
+
+background:#ff4d4d;
+
+border:none;
+
+border-radius:8px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
